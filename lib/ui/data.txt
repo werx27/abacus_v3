@@ -1,0 +1,723 @@
+[
+  {
+    "id": "L001",
+    "unit": "Foundations",
+    "title": "Posture & Parts",
+    "short": "Meet the abacus.",
+    "long": "Learn frame, rods, upper/lower beads; how to hold and clear.",
+    "minRods": 3,
+    "gen": {
+      "mode": "demo",
+      "params": {
+        "steps": [
+          "name-parts",
+          "point-and-repeat"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L002",
+    "unit": "Foundations",
+    "title": "Finger Technique",
+    "short": "Thumb up, index down.",
+    "long": "Thumb moves lower beads up; index moves them down; index for upper bead.",
+    "minRods": 3,
+    "gen": {
+      "mode": "drill-fingers",
+      "params": {
+        "reps": 30,
+        "includeUpperBead": true
+      }
+    }
+  },
+  {
+    "id": "L003",
+    "unit": "Foundations",
+    "title": "Zero Fast",
+    "short": "Reset race.",
+    "long": "Clear to zero with one smooth sweep.",
+    "minRods": 3,
+    "gen": {
+      "mode": "reset",
+      "params": {
+        "timeTargetMs": 3000
+      }
+    }
+  },
+  {
+    "id": "L004",
+    "unit": "Numbers",
+    "title": "0–4 on Ones",
+    "short": "Build 0–4.",
+    "long": "Set and read numbers 0–4 on ones rod.",
+    "minRods": 3,
+    "gen": {
+      "mode": "read-set-0-4",
+      "params": {
+        "count": 20,
+        "rods": 1
+      }
+    }
+  },
+  {
+    "id": "L005",
+    "unit": "Numbers",
+    "title": "5–9 with Five Bead",
+    "short": "Make 5.",
+    "long": "Use upper bead to make 5, then add 1–4.",
+    "minRods": 3,
+    "gen": {
+      "mode": "read-set-5-9",
+      "params": {
+        "count": 20,
+        "rods": 1
+      }
+    }
+  },
+  {
+    "id": "L006",
+    "unit": "Numbers",
+    "title": "0–9 Fluency",
+    "short": "Mix 0–9.",
+    "long": "Quick read/set with clears.",
+    "minRods": 3,
+    "gen": {
+      "mode": "read-set-0-9",
+      "params": {
+        "count": 30,
+        "paceMs": 2500
+      }
+    }
+  },
+  {
+    "id": "L007",
+    "unit": "Place Value",
+    "title": "Tens Appear",
+    "short": "10,20,…90.",
+    "long": "Activate tens rod; multiples of ten.",
+    "minRods": 3,
+    "gen": {
+      "mode": "tens-multiples",
+      "params": {
+        "rangeA": [
+          10,
+          90
+        ],
+        "step": 10,
+        "rods": 2
+      }
+    }
+  },
+  {
+    "id": "L008",
+    "unit": "Place Value",
+    "title": "Two-Digit (No Carry)",
+    "short": "10–99 clean.",
+    "long": "Read/set two-digit numbers without carrying.",
+    "minRods": 3,
+    "gen": {
+      "mode": "two-digit-no-carry",
+      "params": {
+        "rangeA": [
+          10,
+          99
+        ],
+        "rods": 2
+      }
+    }
+  },
+  {
+    "id": "L009",
+    "unit": "Place Value",
+    "title": "Hundreds",
+    "short": "Up to 999.",
+    "long": "Add hundreds rod; read/write 3-digit numbers.",
+    "minRods": 3,
+    "gen": {
+      "mode": "three-digit-no-carry",
+      "params": {
+        "rangeA": [
+          100,
+          999
+        ],
+        "rods": 3
+      }
+    }
+  },
+  {
+    "id": "L010",
+    "unit": "Decompose",
+    "title": "Break Apart",
+    "short": "73 = 70 + 3.",
+    "long": "Build numbers by tens + ones.",
+    "minRods": 3,
+    "gen": {
+      "mode": "decompose-ones-tens",
+      "params": {
+        "rangeA": [
+          10,
+          99
+        ],
+        "decompose": true
+      }
+    }
+  },
+  {
+    "id": "L011",
+    "unit": "Place Value",
+    "title": "Compare Numbers",
+    "short": "<, =, >.",
+    "long": "Compare two numbers using place value logic.",
+    "minRods": 3,
+    "gen": {
+      "mode": "compare",
+      "params": {
+        "rangeA": [
+          0,
+          999
+        ],
+        "pairs": 15
+      }
+    }
+  },
+  {
+    "id": "L012",
+    "unit": "Place Value",
+    "title": "Checkpoint: Place Value",
+    "short": "Quick mastery check.",
+    "long": "Read & set 3-digit numbers within 10s at ≥90% accuracy.",
+    "minRods": 3,
+    "gen": {
+      "mode": "checkpoint",
+      "params": {
+        "targets": [
+          "read-set-3-digit"
+        ],
+        "accuracyTarget": 0.9,
+        "timeTargetMs": 10000
+      }
+    }
+  },
+  {
+    "id": "L013",
+    "unit": "Make 5",
+    "title": "Complements of 5",
+    "short": "1↔4, 2↔3.",
+    "long": "Memorize and use complements of 5 on ones rod.",
+    "minRods": 3,
+    "gen": {
+      "mode": "make5-facts",
+      "params": {
+        "facts": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "count": 20
+      }
+    }
+  },
+  {
+    "id": "L014",
+    "unit": "Make 5",
+    "title": "Near-5 Adding",
+    "short": "+4 = +5 −1.",
+    "long": "Use make-5 strategy to add near 5 efficiently.",
+    "minRods": 3,
+    "gen": {
+      "mode": "near5-add",
+      "params": {
+        "rangeB": [
+          1,
+          4
+        ],
+        "count": 20
+      }
+    }
+  },
+  {
+    "id": "L015",
+    "unit": "Make 5",
+    "title": "Near-5 Subtracting",
+    "short": "−4 = −5 +1.",
+    "long": "Use make-5 strategy to subtract near 5 efficiently.",
+    "minRods": 3,
+    "gen": {
+      "mode": "near5-sub",
+      "params": {
+        "rangeB": [
+          1,
+          4
+        ],
+        "count": 20
+      }
+    }
+  },
+  {
+    "id": "L016",
+    "unit": "Make 5",
+    "title": "One-Rod ± within 0–9",
+    "short": "Fast one-rod.",
+    "long": "Add/sub on ones rod using make-5 where helpful.",
+    "minRods": 3,
+    "gen": {
+      "mode": "one-rod-mix-0-9",
+      "params": {
+        "count": 30,
+        "useMake5": true
+      }
+    }
+  },
+  {
+    "id": "L017",
+    "unit": "Make 5",
+    "title": "Two-Digit: Ones Only",
+    "short": "No carries.",
+    "long": "Operate on ones place with tens fixed.",
+    "minRods": 3,
+    "gen": {
+      "mode": "two-digit-ones-only",
+      "params": {
+        "tensFixed": true,
+        "count": 20
+      }
+    }
+  },
+  {
+    "id": "L018",
+    "unit": "Make 5",
+    "title": "Checkpoint: Make 5",
+    "short": "Mastery check.",
+    "long": "Accurate one-rod near-5 operations at steady tempo.",
+    "minRods": 3,
+    "gen": {
+      "mode": "checkpoint",
+      "params": {
+        "targets": [
+          "near5-add",
+          "near5-sub"
+        ],
+        "accuracyTarget": 0.85,
+        "avgTimeTargetMs": 4500
+      }
+    }
+  },
+  {
+    "id": "L019",
+    "unit": "Make 10",
+    "title": "Complements of 10",
+    "short": "1↔9, 2↔8…",
+    "long": "Memorize complements of 10 for crossing tens.",
+    "minRods": 3,
+    "gen": {
+      "mode": "make10-facts",
+      "params": {
+        "facts": [
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "count": 25
+      }
+    }
+  },
+  {
+    "id": "L020",
+    "unit": "Make 10",
+    "title": "Cross Ten: Adding",
+    "short": "+7 = +10 −3.",
+    "long": "Add across ten on ones rod using make-10.",
+    "minRods": 3,
+    "gen": {
+      "mode": "cross-ten-add-ones",
+      "params": {
+        "rangeB": [
+          6,
+          9
+        ],
+        "count": 20,
+        "showHintPairs": true
+      }
+    }
+  },
+  {
+    "id": "L021",
+    "unit": "Make 10",
+    "title": "Cross Ten: Subtracting",
+    "short": "−7 = −10 +3.",
+    "long": "Subtract across ten on ones rod using make-10.",
+    "minRods": 3,
+    "gen": {
+      "mode": "cross-ten-sub-ones",
+      "params": {
+        "rangeB": [
+          6,
+          9
+        ],
+        "count": 20,
+        "showHintPairs": true
+      }
+    }
+  },
+  {
+    "id": "L022",
+    "unit": "Make 10",
+    "title": "2-Digit Add (Carry Ones)",
+    "short": "Single carry.",
+    "long": "Two-digit addition with carry in ones to tens.",
+    "minRods": 3,
+    "gen": {
+      "mode": "two-digit-add-carry-ones",
+      "params": {
+        "rangeA": [
+          10,
+          99
+        ],
+        "rangeB": [
+          1,
+          9
+        ],
+        "carriesMax": 1,
+        "count": 15
+      }
+    }
+  },
+  {
+    "id": "L023",
+    "unit": "Make 10",
+    "title": "2-Digit Sub (Borrow Ones)",
+    "short": "Single borrow.",
+    "long": "Two-digit subtraction with borrow in ones from tens.",
+    "minRods": 3,
+    "gen": {
+      "mode": "two-digit-sub-borrow-ones",
+      "params": {
+        "rangeA": [
+          10,
+          99
+        ],
+        "rangeB": [
+          1,
+          9
+        ],
+        "borrowsMax": 1,
+        "count": 15
+      }
+    }
+  },
+  {
+    "id": "L024",
+    "unit": "Make 10",
+    "title": "Checkpoint: Make 10",
+    "short": "Carry/borrow check.",
+    "long": "Solve 10 two-digit +/− with single carry/borrow at ≥80% accuracy.",
+    "minRods": 3,
+    "gen": {
+      "mode": "checkpoint",
+      "params": {
+        "targets": [
+          "two-digit-add-carry-ones",
+          "two-digit-sub-borrow-ones"
+        ],
+        "items": 10,
+        "accuracyTarget": 0.8
+      }
+    }
+  },
+  {
+    "id": "L025",
+    "unit": "2-Digit Fluency",
+    "title": "Mixed ± within 20",
+    "short": "No carry/borrow.",
+    "long": "Warm-up fluency with small numbers.",
+    "minRods": 3,
+    "gen": {
+      "mode": "mixed-within-20-no-carry",
+      "params": {
+        "rangeA": [
+          0,
+          20
+        ],
+        "rangeB": [
+          0,
+          20
+        ],
+        "count": 30,
+        "avoidCarryBorrow": true
+      }
+    }
+  },
+  {
+    "id": "L026",
+    "unit": "2-Digit Fluency",
+    "title": "Addition with Carry",
+    "short": "Carry from ones.",
+    "long": "Practice two-digit addition with carry in ones.",
+    "minRods": 3,
+    "gen": {
+      "mode": "add-carry-ones",
+      "params": {
+        "rangeA": [
+          10,
+          99
+        ],
+        "rangeB": [
+          10,
+          99
+        ],
+        "carriesMax": 1,
+        "count": 20
+      }
+    }
+  },
+  {
+    "id": "L027",
+    "unit": "2-Digit Fluency",
+    "title": "Subtraction with Borrow",
+    "short": "Borrow from tens.",
+    "long": "Practice two-digit subtraction with borrow in ones.",
+    "minRods": 3,
+    "gen": {
+      "mode": "sub-borrow-ones",
+      "params": {
+        "rangeA": [
+          10,
+          99
+        ],
+        "rangeB": [
+          10,
+          99
+        ],
+        "borrowsMax": 1,
+        "count": 20
+      }
+    }
+  },
+  {
+    "id": "L028",
+    "unit": "2-Digit Fluency",
+    "title": "Two Carries (Setup)",
+    "short": "Guided practice.",
+    "long": "Introduce problems that may require two carries across tens/hundreds with teacher guidance.",
+    "minRods": 3,
+    "gen": {
+      "mode": "two-carries-setup",
+      "params": {
+        "rangeA": [
+          50,
+          199
+        ],
+        "rangeB": [
+          50,
+          199
+        ],
+        "carriesMax": 2,
+        "guided": true,
+        "count": 12
+      }
+    }
+  },
+  {
+    "id": "L029",
+    "unit": "2-Digit Fluency",
+    "title": "Word Problems (2-Step)",
+    "short": "Apply & reason.",
+    "long": "Solve short story problems requiring two steps with small numbers.",
+    "minRods": 3,
+    "gen": {
+      "mode": "word-problems-2step",
+      "params": {
+        "context": [
+          "apples",
+          "stickers",
+          "marbles"
+        ],
+        "rangeA": [
+          0,
+          99
+        ],
+        "count": 10
+      }
+    }
+  },
+  {
+    "id": "L030",
+    "unit": "2-Digit Fluency",
+    "title": "Checkpoint: Fluency",
+    "short": "Speed + accuracy.",
+    "long": "Mixed +/− at ≥90% accuracy with steady tempo.",
+    "minRods": 3,
+    "gen": {
+      "mode": "fluency-check",
+      "params": {
+        "items": 20,
+        "accuracyTarget": 0.9,
+        "avgTimeTargetMs": 4500
+      }
+    }
+  },
+  {
+    "id": "L031",
+    "unit": "3-Digit & Beyond",
+    "title": "3-Digit Read/Set",
+    "short": "Fast build.",
+    "long": "Quickly read and set 3-digit numbers; random build.",
+    "minRods": 6,
+    "gen": {
+      "mode": "three-digit-read-set",
+      "params": {
+        "rangeA": [
+          100,
+          999
+        ],
+        "count": 25,
+        "paceMs": 2200
+      }
+    }
+  },
+  {
+    "id": "L032",
+    "unit": "3-Digit & Beyond",
+    "title": "3-Digit Addition",
+    "short": "1–2 carries.",
+    "long": "Addition up to 999 with up to two carries.",
+    "minRods": 6,
+    "gen": {
+      "mode": "three-digit-add",
+      "params": {
+        "rangeA": [
+          100,
+          999
+        ],
+        "rangeB": [
+          10,
+          999
+        ],
+        "carriesMax": 2,
+        "count": 18
+      }
+    }
+  },
+  {
+    "id": "L033",
+    "unit": "3-Digit & Beyond",
+    "title": "3-Digit Subtraction",
+    "short": "1–2 borrows.",
+    "long": "Subtraction up to 999 with up to two borrows.",
+    "minRods": 6,
+    "gen": {
+      "mode": "three-digit-sub",
+      "params": {
+        "rangeA": [
+          100,
+          999
+        ],
+        "rangeB": [
+          10,
+          999
+        ],
+        "borrowsMax": 2,
+        "count": 18
+      }
+    }
+  },
+  {
+    "id": "L034",
+    "unit": "3-Digit & Beyond",
+    "title": "Estimate & Check",
+    "short": "Sense-making.",
+    "long": "Round, estimate, and check reasonableness of results.",
+    "minRods": 6,
+    "gen": {
+      "mode": "estimation",
+      "params": {
+        "rangeA": [
+          100,
+          999
+        ],
+        "rangeB": [
+          10,
+          999
+        ],
+        "roundTo": [
+          10,
+          100
+        ],
+        "count": 12
+      }
+    }
+  },
+  {
+    "id": "L035",
+    "unit": "3-Digit & Beyond",
+    "title": "Mixed Challenge",
+    "short": "Timed sets.",
+    "long": "Mixed 3-digit +/− time challenges (accuracy first).",
+    "minRods": 6,
+    "gen": {
+      "mode": "mixed-3digit-challenge",
+      "params": {
+        "rangeA": [
+          100,
+          999
+        ],
+        "rangeB": [
+          10,
+          999
+        ],
+        "count": 20,
+        "targetAccuracy": 0.85
+      }
+    }
+  },
+  {
+    "id": "L036",
+    "unit": "3-Digit & Beyond",
+    "title": "Final Check + Anzan Intro",
+    "short": "Close eyes.",
+    "long": "Final mastery check and begin mental calculation with 1–2 rods.",
+    "minRods": 6,
+    "gen": {
+      "mode": "final-check-anzan-intro",
+      "params": {
+        "flashMs": [
+          800,
+          500
+        ],
+        "items": 10,
+        "targets": [
+          "three-digit-add",
+          "three-digit-sub"
+        ],
+        "accuracyTarget": 0.85
+      }
+    }
+  }
+]
